@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "make": "Toyota",
+    "model": "Camry",
+    "year": 2020,
+    "price": 20000,
+    "body": "Sedan",
+    "image": "/api/images?make=Toyota&model=Camry&year=2020"
+  },
+  {
+    "id": 2,
+    "make": "Honda",
+    "model": "Civic",
+    "year": 2021,
+    "price": 18500,
+    "body": "Sedan",
+    "image": "/api/images?make=Honda&model=Civic&year=2021"
+  },
+  {
+    "id": 3,
+    "make": "Toyota",
+    "model": "RAV4",
+    "year": 2019,
+    "price": 24500,
+    "body": "SUV",
+    "image": "/api/images?make=Toyota&model=RAV4&year=2019"
+  },
+  {
+    "id": 4,
+    "make": "BMW",
+    "model": "320i",
+    "year": 2018,
+    "price": 21000,
+    "body": "Sedan",
+    "image": "/api/images?make=BMW&model=320i&year=2018"
+  },
+  {
+    "id": 5,
+    "make": "Kia",
+    "model": "Sportage",
+    "year": 2022,
+    "price": 26000,
+    "body": "SUV",
+    "image": "/api/images?make=Kia&model=Sportage&year=2022"
+  },
+  {
+    "id": 6,
+    "make": "Skoda",
+    "model": "Octavia",
+    "year": 2019,
+    "price": 17000,
+    "body": "Liftback",
+    "image": "/api/images?make=Skoda&model=Octavia&year=2019"
+  },
+  {
+    "id": 7,
+    "make": "Mazda",
+    "model": "3",
+    "year": 2020,
+    "price": 16000,
+    "body": "Hatch",
+    "image": "/api/images?make=Mazda&model=3&year=2020"
+  },
+  {
+    "id": 8,
+    "make": "Audi",
+    "model": "A4",
+    "year": 2018,
+    "price": 21500,
+    "body": "Sedan",
+    "image": "/api/images?make=Audi&model=A4&year=2018"
+  },
+  {
+    "id": 9,
+    "make": "BMW",
+    "model": "X5",
+    "year": 2019,
+    "price": 35500,
+    "body": "SUV",
+    "image": "/api/images?make=BMW&model=X5&year=2019"
+  },
+  {
+    "id": 10,
+    "make": "Volkswagen",
+    "model": "Golf",
+    "year": 2021,
+    "price": 18000,
+    "body": "Hatch",
+    "image": "/api/images?make=Volkswagen&model=Golf&year=2021"
+  },
+  {
+    "id": 11,
+    "make": "Hyundai",
+    "model": "Elantra",
+    "year": 2020,
+    "price": 15500,
+    "body": "Sedan",
+    "image": "/api/images?make=Hyundai&model=Elantra&year=2020"
+  },
+  {
+    "id": 12,
+    "make": "Subaru",
+    "model": "Outback",
+    "year": 2022,
+    "price": 30000,
+    "body": "Wagon",
+    "image": "/api/images?make=Subaru&model=Outback&year=2022"
+  },
+  {
+    "id": 13,
+    "make": "Ford",
+    "model": "Mustang",
+    "year": 2020,
+    "price": 32000,
+    "body": "Coupe",
+    "image": "/api/images?make=Ford&model=Mustang&year=2020"
+  },
+  {
+    "id": 14,
+    "make": "Tesla",
+    "model": "Model 3",
+    "year": 2021,
+    "price": 38000,
+    "body": "Sedan",
+    "image": "/api/images?make=Tesla&model=Model%203&year=2021"
+  },
+  {
+    "id": 15,
+    "make": "Nissan",
+    "model": "Qashqai",
+    "year": 2019,
+    "price": 19500,
+    "body": "Crossover",
+    "image": "/api/images?make=Nissan&model=Qashqai&year=2019"
+  },
+  {
+    "id": 16,
+    "make": "Mercedes-Benz",
+    "model": "C 200",
+    "year": 2018,
+    "price": 23000,
+    "body": "Sedan",
+    "image": "/api/images?make=Mercedes-Benz&model=C%20200&year=2018"
+  },
+  {
+    "id": 17,
+    "make": "Porsche",
+    "model": "Macan",
+    "year": 2020,
+    "price": 52000,
+    "body": "SUV",
+    "image": "/api/images?make=Porsche&model=Macan&year=2020"
+  },
+  {
+    "id": 18,
+    "make": "Toyota",
+    "model": "Corolla",
+    "year": 2022,
+    "price": 19000,
+    "body": "Sedan",
+    "image": "/api/images?make=Toyota&model=Corolla&year=2022"
+  },
+  {
+    "id": 19,
+    "make": "Volkswagen",
+    "model": "Tiguan",
+    "year": 2020,
+    "price": 27000,
+    "body": "SUV",
+    "image": "/api/images?make=Volkswagen&model=Tiguan&year=2020"
+  },
+  {
+    "id": 20,
+    "make": "Mazda",
+    "model": "MX-5",
+    "year": 2019,
+    "price": 26000,
+    "body": "Convertible",
+    "image": "/api/images?make=Mazda&model=MX-5&year=2019"
+  }
+]

@@ -1,0 +1,226 @@
+@import './tokens.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply antialiased scroll-smooth;
+    background-color: var(--bg-base);
+    color: var(--text-primary);
+  }
+
+  body {
+    @apply font-sans antialiased text-[var(--text-primary)] bg-[var(--bg-base)] m-0 p-0;
+    font-family: var(--font-sans);
+    transition:
+      background-color 0.2s ease,
+      color 0.2s ease;
+  }
+
+  a {
+    color: var(--accent);
+    text-decoration: none;
+
+    &:hover {
+      color: var(--accent-hover);
+    }
+  }
+
+  img,
+  video {
+    @apply block max-w-full h-auto;
+  }
+
+  input,
+  button,
+  textarea,
+  select {
+    @apply font-sans;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-semibold leading-tight;
+    color: var(--text-primary);
+  }
+
+  p {
+    @apply leading-relaxed;
+    color: var(--text-secondary);
+  }
+}
+
+@layer components {
+  .card {
+    @apply rounded-lg bg-[var(--bg-card)]
+           border border-[var(--bg-card-border)]
+           shadow-card transition-shadow duration-300;
+
+    &:hover {
+      @apply shadow-card-hover;
+    }
+
+    &-title {
+      @apply text-lg font-semibold mb-2;
+    }
+
+    &-subtitle {
+      @apply text-sm text-tertiary;
+    }
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center px-4 py-2
+           rounded-md font-medium transition-colors duration-200;
+    background-color: var(--accent);
+    color: var(--text-inverted);
+
+    &:hover {
+      background-color: var(--accent-hover);
+    }
+
+    &--ghost {
+      background-color: transparent;
+      border: 1px solid var(--accent);
+      color: var(--accent);
+
+      &:hover {
+        background-color: var(--control-hover);
+      }
+    }
+  }
+
+  .chip {
+    @apply inline-flex items-center justify-center px-3 py-1 rounded-full
+           text-sm transition-colors duration-200;
+    background-color: var(--chip-bg);
+    color: var(--text-primary);
+
+    &:hover {
+      background-color: var(--chip-bg-hover);
+    }
+
+    &--active {
+      background-color: var(--accent);
+      color: var(--text-inverted);
+    }
+  }
+
+  .section {
+    @apply p-4 sm:p-6 lg:p-8;
+  }
+}
+
+@layer utilities {
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+  .shadow-card-hover {
+    box-shadow: var(--shadow-card-hover);
+  }
+  .shadow-fav {
+    box-shadow: var(--shadow-fav);
+  }
+  .shadow-fav-hover {
+    box-shadow: var(--shadow-fav-hover);
+  }
+
+  .bg-chip {
+    background-color: var(--chip-bg);
+  }
+  .bg-chip--hover {
+    background-color: var(--chip-bg-hover);
+  }
+
+  .bg-menu {
+    background-color: var(--menu-bg);
+  }
+  .shadow-menu {
+    box-shadow: var(--shadow-menu);
+  }
+
+  .text-tertiary {
+    color: var(--text-tertiary);
+  }
+  .border-card {
+    border-color: var(--bg-card-border);
+  }
+
+  .section-container {
+    @apply w-full mx-auto; /* width: 100%; margin-inline: auto */
+    max-width: theme(screens.xl); /* 1280px по твоему config'у */
+    padding-inline: theme(spacing.4); /* 1rem на мобиле */
+  }
+
+  @screen sm {
+    .section-container {
+      padding-inline: theme(spacing.6); /* 1.5rem */
+    }
+  }
+
+  @screen lg {
+    .section-container {
+      padding-inline: theme(spacing.8); /* 2rem */
+    }
+  }
+
+  /* Вертикальные отступы секции — оставляем через @apply */
+  .section {
+    @apply py-4 sm:py-6 lg:py-8;
+  }
+
+  /* shimmer skeleton */
+  .skeleton {
+    position: relative;
+    overflow: hidden;
+    background: color-mix(in oklab, var(--bg-card), #fff 6%);
+  }
+  .skeleton::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    transform: translateX(-100%);
+    background: linear-gradient(
+      90deg,
+      transparent 0%,
+      color-mix(in oklab, #fff, #000 85%) 45%,
+      color-mix(in oklab, #fff, #000 85%) 55%,
+      transparent 100%
+    );
+    animation: skeleton-shimmer 1.25s infinite;
+    opacity: 0.18;
+  }
+  @keyframes skeleton-shimmer {
+    100% {
+      transform: translateX(100%);
+    }
+  }
+
+  .skeleton-text {
+    height: 0.9em;
+    border-radius: 4px;
+  }
+  .skeleton-rounded {
+    border-radius: var(--radius-md);
+  }
+  .skeleton-chip {
+    height: 1.75rem;
+    border-radius: 9999px;
+  }
+
+  .text-brand {
+    color: var(--brand);
+  }
+  .bg-brand {
+    background-color: var(--brand);
+  }
+  .border-brand {
+    border-color: var(--brand);
+  }
+}

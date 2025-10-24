@@ -1,0 +1,11 @@
+# сборка/вывод
+.nuxt
+.output
+dist
+coverage
+
+# пакеты
+node_modules
+
+# логи
+*.log
